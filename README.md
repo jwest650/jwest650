@@ -25,6 +25,6 @@ I’m currently deepening my knowledge of **backend development, authentication,
 
 I’m open to collaborating on web applications, backend projects, and open-source projects.
 
-📫 Reach me on social media: **@jerrygasu0**
+📫 Reach me on social media: jerrygasu0@gmail.com
 
 ⚡ Fun fact: I enjoy listening to music, writing code, and boxing.
