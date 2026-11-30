@@ -1,49 +1,30 @@
-# Hi there I'm Jerry Gasu a fullStack Developer👋
+# Hi there, I’m Jerry Gasu 👋
 
-    🔭 I’m currently working on a Ticketting App
-    
-    🌱 I’m currently learning Microservices,Docker and Kubernetes.
-    
-    👯 I’m looking to collaborate on projects.
-    
-    🤔 I’m looking for help with understanding Backend Development, Authentication and System Design
-    
-    💬 Ask me about (HTML & CSS, JAVASCRIPT, REACTJS, Nextjs, Typescript NODEJS, MARKOJS)
-    
-    📫 How to reach me:on social media @jerrygasu0
-    
-    ⚡ Fun fact: Listening to Music, writing Code and boxing
-    
-# Languages and Tools
+## Full-Stack Developer
 
-   ⭐ HTML & CSS
-    
-   ⭐ Docker
-    
-   ⭐ Kubernetes
-    
-   ⭐ JAVASCRIPT
-    
-   ⭐ REACTJS
-    
-   ⭐  Nextjs
-    
-   ⭐ Typescript
-    
-   ⭐ NODEJS
-    
-  ⭐  EXPRESS
-    
-  ⭐  GIT
-    
-  ⭐  MONGODB
-    
-  ⭐ FIREBASE
-    
-  ⭐  PHP/LARAVEL    
+I’m a Full-Stack Developer focused on building scalable web applications and backend systems.  
+I work with **system design, microservices, Docker, Kubernetes, and AWS**, with strong experience in **JavaScript, TypeScript, React, Next.js, Node.js, and Express**.
 
+I’m currently deepening my knowledge of **backend development, authentication, system design, and cloud-native architecture**.
 
+## What I’m working on
 
+- Building full-stack applications with React, Next.js, Node.js, and MongoDB
+- Designing and developing RESTful APIs and backend services
+- Learning and applying microservices architecture, Docker, Kubernetes, and AWS
+- Exploring authentication, security, scalability, and system-design patterns
 
+## Tech Stack
 
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React.js, Next.js,Tanstack react 
+**Backend:** Node.js, Express.js, PHP, Laravel ,Nuxt js 
+**Databases & Services:** MongoDB, Firebase  
+**DevOps & Cloud:** Docker, Kubernetes, AWS, Git  
 
+## Let’s collaborate
+
+I’m open to collaborating on web applications, backend projects, and open-source projects.
+
+📫 Reach me on social media: **@jerrygasu0**
+
+⚡ Fun fact: I enjoy listening to music, writing code, and boxing.
