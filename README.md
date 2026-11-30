@@ -17,7 +17,7 @@ I’m currently deepening my knowledge of **backend development, authentication,
 ## Tech Stack
 
 **Frontend:** HTML, CSS, JavaScript, TypeScript, React.js, Next.js,Tanstack react 
-**Backend:** Node.js, Express.js, PHP, Laravel ,Nuxt js 
+**Backend:** Node.js, Express.js, PHP, Laravel ,Nest js 
 **Databases & Services:** MongoDB, Firebase  
 **DevOps & Cloud:** Docker, Kubernetes, AWS, Git  
 
